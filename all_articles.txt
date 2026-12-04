@@ -293,3 +293,4 @@ articles/news/linum-21k-text-to-image-custom-model-side-hustle-20261107/index.ht
 articles/cases/ai-comic-drama-service-side-hustle-20261107/index.html
 articles/news/anthropic-valuation-cut-ai-tool-price-rise-side-hustle-20261108/index.html
 articles/cases/ai-bookkeeping-assistant-claude-finance-side-hustle-20261205/index.html
+articles/news/ai-agent-hiring-freeze-side-hustle-20261205/index.html
