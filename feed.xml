@@ -5,12 +5,32 @@
   <link href="https://www.aitoollab.top/feed.xml" rel="self"/>
   <link href="https://www.aitoollab.top/"/>
   <id>https://www.aitoollab.top/</id>
-  <updated>2026-11-08T08:00:00+08:00</updated>
+  <updated>2026-12-05T08:00:00+08:00</updated>
   <author>
     <name>AiToollab</name>
     <uri>https://www.aitoollab.top</uri>
   </author>
   <generator uri="https://www.aitoollab.top/">AiToollab Generator</generator>
+
+  <entry>
+    <title>AI代理冻结初级岗招聘，普通人怎么吃到AI副业这波红利</title>
+    <link href="https://www.aitoollab.top/articles/news/ai-agent-hiring-freeze-side-hustle-20261205/"/>
+    <id>https://www.aitoollab.top/articles/news/ai-agent-hiring-freeze-side-hustle-20261205/</id>
+    <updated>2026-12-05T08:00:00+08:00</updated>
+    <published>2026-12-05T08:00:00+08:00</published>
+    <summary type="text">最新数据显示AI代理让初级岗招聘暴跌40%，公司不裁人但关上了入门的门。门变窄的地方就是生意出现的地方，三个AI副业方向。。</summary>
+    <category term="热点"/>
+  </entry>
+
+  <entry>
+    <title>AI记账助理副业，Claude个人理财上线，帮人管钱的第一份工怎么接</title>
+    <link href="https://www.aitoollab.top/articles/cases/ai-bookkeeping-assistant-claude-finance-side-hustle-20261205/"/>
+    <id>https://www.aitoollab.top/articles/cases/ai-bookkeeping-assistant-claude-finance-side-hustle-20261205/</id>
+    <updated>2026-12-05T08:00:00+08:00</updated>
+    <published>2026-12-05T08:00:00+08:00</published>
+    <summary type="text">Anthropic上线Personal Finance，OpenAI收购理财创业公司Hiro，AI记账助理这个方向被大厂。。</summary>
+    <category term="案例"/>
+  </entry>
 
   <entry>
     <title>Anthropic估值被砍4000亿美元，AI涨价潮来了，普通人怎么反着赚</title>
@@ -20,6 +40,16 @@
     <published>2026-11-08T08:00:00+08:00</published>
     <summary type="text">Anthropic IPO估值从1.5万亿被压到1.1万亿，AI涨价潮开始。普通人怎么在涨价前锁住利润？订阅额度套利、贵。。</summary>
     <category term="热点"/>
+  </entry>
+
+  <entry>
+    <title>AI有声书怎么接单，100万字真人报价2万，AI流水线几百块</title>
+    <link href="https://www.aitoollab.top/articles/cases/ai-audiobook-production-service-side-hustle-20261108/"/>
+    <id>https://www.aitoollab.top/articles/cases/ai-audiobook-production-service-side-hustle-20261108/</id>
+    <updated>2026-11-08T08:00:00+08:00</updated>
+    <published>2026-11-08T08:00:00+08:00</published>
+    <summary type="text">一本100万字的有声书，真人全套报价1万到2万5，AI配音只要几百块。本文拆解画本、演播、后期、审听四个环节的真实市场报。。</summary>
+    <category term="案例"/>
   </entry>
 
   <entry>
@@ -180,36 +210,6 @@
     <published>2026-09-16T08:00:00+08:00</published>
     <summary type="text">AI活动策划教程，教你用ChatGPT、Canva和表格整理婚礼、年会、生日会的预算、流程与供应商清单。</summary>
     <category term="教程"/>
-  </entry>
-
-  <entry>
-    <title>苹果Siri开放第三方AI模型 普通人怎么靠AI助手服务赚钱</title>
-    <link href="https://www.aitoollab.top/articles/news/apple-siri-third-party-ai-side-hustle-20260915/"/>
-    <id>https://www.aitoollab.top/articles/news/apple-siri-third-party-ai-side-hustle-20260915/</id>
-    <updated>2026-09-15T08:00:00+08:00</updated>
-    <published>2026-09-15T08:00:00+08:00</published>
-    <summary type="text">苹果Siri开放第三方AI模型，Claude和ChatGPT可能直接接管系统任务。普通人怎么靠AI助手服务赚钱，本文拆解。。</summary>
-    <category term="热点"/>
-  </entry>
-
-  <entry>
-    <title>KITE AI记忆系统副业，帮团队给Claude和智能体装长期记忆，一单500-3000元</title>
-    <link href="https://www.aitoollab.top/articles/cases/ai-memory-kite-service-side-hustle-20260915/"/>
-    <id>https://www.aitoollab.top/articles/cases/ai-memory-kite-service-side-hustle-20260915/</id>
-    <updated>2026-09-15T08:00:00+08:00</updated>
-    <published>2026-09-15T08:00:00+08:00</published>
-    <summary type="text">Memoket开源KITE用无向量的方式给AI智能体建立可追溯长期记忆。本文拆解AI记忆系统搭建服务，包含工具原理、三档。。</summary>
-    <category term="案例"/>
-  </entry>
-
-  <entry>
-    <title>OpenAI Agents API上线 普通人怎么靠云端AI Agent接单赚钱</title>
-    <link href="https://www.aitoollab.top/articles/news/openai-agents-api-side-hustle-20260914/"/>
-    <id>https://www.aitoollab.top/articles/news/openai-agents-api-side-hustle-20260914/</id>
-    <updated>2026-09-14T08:00:00+08:00</updated>
-    <published>2026-09-14T08:00:00+08:00</published>
-    <summary type="text">OpenAI Agents API上线，普通人怎么靠云端AI Agent接单赚钱？本文拆解资料整理、企业流程自动化和AI。。</summary>
-    <category term="热点"/>
   </entry>
 
 </feed>
