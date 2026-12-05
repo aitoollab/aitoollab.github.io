@@ -5,12 +5,32 @@
   <link href="https://www.aitoollab.top/feed.xml" rel="self"/>
   <link href="https://www.aitoollab.top/"/>
   <id>https://www.aitoollab.top/</id>
-  <updated>2026-12-05T08:00:00+08:00</updated>
+  <updated>2026-12-06T08:00:00+08:00</updated>
   <author>
     <name>AiToollab</name>
     <uri>https://www.aitoollab.top</uri>
   </author>
   <generator uri="https://www.aitoollab.top/">AiToollab Generator</generator>
+
+  <entry>
+    <title>AI网站开发自由职业凉了？17年老接单匠的告别信里藏着普通人接单的新活法</title>
+    <link href="https://www.aitoollab.top/articles/news/ai-webdev-freelance-end-new-side-hustle-20261206/"/>
+    <id>https://www.aitoollab.top/articles/news/ai-webdev-freelance-end-new-side-hustle-20261206/</id>
+    <updated>2026-12-06T08:00:00+08:00</updated>
+    <published>2026-12-06T08:00:00+08:00</published>
+    <summary type="text">干了17年的自由网页开发突然没人买单了，客户两个token就搞定。AI副业怎么找新出路？三个方向普通人今天就能上手，最后。。</summary>
+    <category term="热点"/>
+  </entry>
+
+  <entry>
+    <title>无人值守AI Agent副业，OpenAI Dot替老板盯盘被裁，普通人怎么把它变成生意</title>
+    <link href="https://www.aitoollab.top/articles/cases/ai-remote-work-guardian-agent-side-hustle-20261206/"/>
+    <id>https://www.aitoollab.top/articles/cases/ai-remote-work-guardian-agent-side-hustle-20261206/</id>
+    <updated>2026-12-06T08:00:00+08:00</updated>
+    <published>2026-12-06T08:00:00+08:00</published>
+    <summary type="text">OpenAI Dot 12月2日降到20美元档全球开放，HN上766分热帖里它已经替老板盯盘顶掉了岗位。本文拆解Dot效。。</summary>
+    <category term="案例"/>
+  </entry>
 
   <entry>
     <title>AI代理冻结初级岗招聘，普通人怎么吃到AI副业这波红利</title>
@@ -189,26 +209,6 @@
     <updated>2026-09-16T08:00:00+08:00</updated>
     <published>2026-09-16T08:00:00+08:00</published>
     <summary type="text">AI定制儿童故事书教程，教你用ChatGPT、Childbook.ai和Canva制作角色稳定、适合送礼的个性化儿童绘本。。</summary>
-    <category term="教程"/>
-  </entry>
-
-  <entry>
-    <title>AI市场调研教程，普通人用ChatGPT做竞品分析报告</title>
-    <link href="https://www.aitoollab.top/tutorials/ai-market-research-tutorial-20260916/"/>
-    <id>https://www.aitoollab.top/tutorials/ai-market-research-tutorial-20260916/</id>
-    <updated>2026-09-16T08:00:00+08:00</updated>
-    <published>2026-09-16T08:00:00+08:00</published>
-    <summary type="text">AI市场调研教程，教你用ChatGPT和Perplexity整理竞品、用户评价与价格信息，做出能交付给客户的轻量研究报告。。</summary>
-    <category term="教程"/>
-  </entry>
-
-  <entry>
-    <title>AI活动策划教程，普通人用ChatGPT做婚礼和年会方案</title>
-    <link href="https://www.aitoollab.top/tutorials/ai-event-planning-tutorial-20260916/"/>
-    <id>https://www.aitoollab.top/tutorials/ai-event-planning-tutorial-20260916/</id>
-    <updated>2026-09-16T08:00:00+08:00</updated>
-    <published>2026-09-16T08:00:00+08:00</published>
-    <summary type="text">AI活动策划教程，教你用ChatGPT、Canva和表格整理婚礼、年会、生日会的预算、流程与供应商清单。</summary>
     <category term="教程"/>
   </entry>
 
