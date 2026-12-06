@@ -5,12 +5,22 @@
   <link href="https://www.aitoollab.top/feed.xml" rel="self"/>
   <link href="https://www.aitoollab.top/"/>
   <id>https://www.aitoollab.top/</id>
-  <updated>2026-12-06T08:00:00+08:00</updated>
+  <updated>2026-12-07T08:00:00+08:00</updated>
   <author>
     <name>AiToollab</name>
     <uri>https://www.aitoollab.top</uri>
   </author>
   <generator uri="https://www.aitoollab.top/">AiToollab Generator</generator>
+
+  <entry>
+    <title>DeepSeek 748B挤进一张RTX 4090 本地AI部署怎么帮中小企业赚钱 | AiToollab</title>
+    <link href="https://www.aitoollab.top/articles/news/deepseek-v4-1-flash-single-4090-local-ai-service-side-hustle-20261207/"/>
+    <id>https://www.aitoollab.top/articles/news/deepseek-v4-1-flash-single-4090-local-ai-service-side-hustle-20261207/</id>
+    <updated>2026-12-07T08:00:00+08:00</updated>
+    <published>2026-12-07T08:00:00+08:00</published>
+    <summary type="text">DeepSeek-V4.1-Flash 748B模型跑在单张RTX 4090上，AI本地化部署成本大降。普通人怎么用AI。。</summary>
+    <category term="热点"/>
+  </entry>
 
   <entry>
     <title>AI网站开发自由职业凉了？17年老接单匠的告别信里藏着普通人接单的新活法</title>
@@ -200,16 +210,6 @@
     <published>2026-09-16T08:00:00+08:00</published>
     <summary type="text">GitHub上新出的Video Gen Client，把Seedance、可灵、海螺和Wan接到一个Python接口。本。。</summary>
     <category term="案例"/>
-  </entry>
-
-  <entry>
-    <title>AI定制儿童故事书教程，普通人做个性化绘本送礼</title>
-    <link href="https://www.aitoollab.top/tutorials/ai-personalized-storybook-tutorial-20260916/"/>
-    <id>https://www.aitoollab.top/tutorials/ai-personalized-storybook-tutorial-20260916/</id>
-    <updated>2026-09-16T08:00:00+08:00</updated>
-    <published>2026-09-16T08:00:00+08:00</published>
-    <summary type="text">AI定制儿童故事书教程，教你用ChatGPT、Childbook.ai和Canva制作角色稳定、适合送礼的个性化儿童绘本。。</summary>
-    <category term="教程"/>
   </entry>
 
 </feed>
