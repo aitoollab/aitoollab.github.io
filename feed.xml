@@ -23,6 +23,36 @@
   </entry>
 
   <entry>
+    <title>AI菜谱教程 用AI生成一周不重样的做菜计划</title>
+    <link href="https://www.aitoollab.top/tutorials/ai-recipe-planning-tutorial-20261207/"/>
+    <id>https://www.aitoollab.top/tutorials/ai-recipe-planning-tutorial-20261207/</id>
+    <updated>2026-12-07T08:00:00+08:00</updated>
+    <published>2026-12-07T08:00:00+08:00</published>
+    <summary type="text">手把手教你用AI做菜谱规划。冰箱里剩什么食材告诉AI，自动生成一周不重样的做菜计划，含买菜清单和做法步骤，实测解决每天吃。。</summary>
+    <category term="教程"/>
+  </entry>
+
+  <entry>
+    <title>AI漫画制作教程 零基础用AI画四格条漫</title>
+    <link href="https://www.aitoollab.top/tutorials/ai-comic-strip-tutorial-20261207/"/>
+    <id>https://www.aitoollab.top/tutorials/ai-comic-strip-tutorial-20261207/</id>
+    <updated>2026-12-07T08:00:00+08:00</updated>
+    <published>2026-12-07T08:00:00+08:00</published>
+    <summary type="text">零基础也能用AI画漫画。从分镜脚本到角色一致性再到排版配字，手把手教你用AI做四格条漫，实测一条漫画2小时搞定，还能投稿。。</summary>
+    <category term="教程"/>
+  </entry>
+
+  <entry>
+    <title>AI头像生成教程 用AI做微信个性头像 3分钟搞定</title>
+    <link href="https://www.aitoollab.top/tutorials/ai-avatar-generation-tutorial-20261207/"/>
+    <id>https://www.aitoollab.top/tutorials/ai-avatar-generation-tutorial-20261207/</id>
+    <updated>2026-12-07T08:00:00+08:00</updated>
+    <published>2026-12-07T08:00:00+08:00</published>
+    <summary type="text">手把手教你用AI生成个性头像。微信头像、社交头像都能做，从选工具到写提示词再到风格调整，每一步都有具体操作和提示词模板，。。</summary>
+    <category term="教程"/>
+  </entry>
+
+  <entry>
     <title>AI网站开发自由职业凉了？17年老接单匠的告别信里藏着普通人接单的新活法</title>
     <link href="https://www.aitoollab.top/articles/news/ai-webdev-freelance-end-new-side-hustle-20261206/"/>
     <id>https://www.aitoollab.top/articles/news/ai-webdev-freelance-end-new-side-hustle-20261206/</id>
@@ -180,36 +210,6 @@
     <published>2026-09-18T08:00:00+08:00</published>
     <summary type="text">AI家庭预算表制作教程，教你用ChatGPT和Excel整理收入、固定支出、可变开销与储蓄目标，适合家庭记账和预算管理。</summary>
     <category term="教程"/>
-  </entry>
-
-  <entry>
-    <title>ChatGPT Sponsored Agents上线，普通人怎么靠AI广告代运营赚钱</title>
-    <link href="https://www.aitoollab.top/articles/news/openai-chatgpt-sponsored-agents-side-hustle-20260917/"/>
-    <id>https://www.aitoollab.top/articles/news/openai-chatgpt-sponsored-agents-side-hustle-20260917/</id>
-    <updated>2026-09-17T08:00:00+08:00</updated>
-    <published>2026-09-17T08:00:00+08:00</published>
-    <summary type="text">ChatGPT Sponsored Agents开始测试，普通人怎么靠AI广告代运营赚钱？本文拆解AI广告素材、对话式销。。</summary>
-    <category term="热点"/>
-  </entry>
-
-  <entry>
-    <title>AI代码质量审计服务怎么赚钱，帮客户给Vibe Coding加上质量闸门</title>
-    <link href="https://www.aitoollab.top/articles/cases/ai-code-quality-audit-service-side-hustle-20260917/"/>
-    <id>https://www.aitoollab.top/articles/cases/ai-code-quality-audit-service-side-hustle-20260917/</id>
-    <updated>2026-09-17T08:00:00+08:00</updated>
-    <published>2026-09-17T08:00:00+08:00</published>
-    <summary type="text">GitHub新项目gap-trap能读取代码库、生成项目规则并安装质量闸门。本文拆解AI代码质量审计服务的工具链、报价、。。</summary>
-    <category term="案例"/>
-  </entry>
-
-  <entry>
-    <title>OpenClips和Boreal上线，普通人怎么靠AI产品视频接单赚钱</title>
-    <link href="https://www.aitoollab.top/articles/news/openclips-boreal-ai-video-side-hustle-20260916/"/>
-    <id>https://www.aitoollab.top/articles/news/openclips-boreal-ai-video-side-hustle-20260916/</id>
-    <updated>2026-09-16T08:00:00+08:00</updated>
-    <published>2026-09-16T08:00:00+08:00</published>
-    <summary type="text">OpenClips和Boreal把AI产品视频制作的成本与等待时间压了下来，普通人怎么靠AI产品宣传视频接单赚钱？本文拆。。</summary>
-    <category term="热点"/>
   </entry>
 
 </feed>
