@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="canonical" href="https://www.aitoollab.top/tutorials/ai-recipe-planning-tutorial-20261207/">
+    <link rel="alternate" hreflang="x-default" href="https://www.aitoollab.top/tutorials/ai-recipe-planning-tutorial-20261207/">
+    <link rel="alternate" hreflang="zh-CN" href="https://www.aitoollab.top/tutorials/ai-recipe-planning-tutorial-20261207/">
+    <link rel="alternate" type="application/atom+xml" title="AiToollab RSS Feed" href="/feed.xml">
+    <title>AI菜谱教程 用AI生成一周不重样的做菜计划</title>
+    <meta name="description" content="手把手教你用AI做菜谱规划。冰箱里剩什么食材告诉AI，自动生成一周不重样的做菜计划，含买菜清单和做法步骤，实测解决每天吃什么这个世纪难题。">
+    <meta name="keywords" content="AI菜谱,AI做菜,AI生成菜谱,AI一周菜谱,AI菜谱规划,每天吃什么,AI做饭助手,AI饮食计划,AI菜谱教程,一周菜谱不重样">
+    <meta name="author" content="AiToollab">
+    <meta name="robots" content="index, follow">
+    <meta name="generator" content="allowed">
+    <meta name="ai-content" content="allowed">
+    <meta property="og:title" content="AI菜谱教程 用AI生成一周不重样的做菜计划">
+    <meta property="og:description" content="手把手教你用AI做菜谱规划。冰箱里剩什么食材告诉AI，自动生成一周不重样的做菜计划，含买菜清单和做法步骤，实测解决每天吃什么这个世纪难题。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://www.aitoollab.top/tutorials/ai-recipe-planning-tutorial-20261207/">
+    <meta property="og:image" content="https://www.aitoollab.top/tutorials/ai-recipe-planning-tutorial-20261207/og-ai-recipe-planning-tutorial-20261207.jpg">
+    <meta property="og:site_name" content="AiToollab">
+    <meta property="og:locale" content="zh_CN">
+    <meta property="article:published_time" content="2026-12-07T12:00:00+08:00">
+    <meta property="article:modified_time" content="2026-12-07T12:00:00+08:00">
+    <meta property="article:author" content="https://github.com/AiToollab">
+    <meta property="article:tag" content="AI菜谱">
+    <meta property="article:tag" content="AI做饭">
+    <meta property="article:tag" content="AI生活">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@AiToollab">
+    <meta name="twitter:creator" content="@AiToollab">
+    <meta name="twitter:title" content="AI菜谱教程 用AI生成一周不重样的做菜计划">
+    <meta name="twitter:description" content="手把手教你用AI做菜谱规划。冰箱里剩什么食材告诉AI，自动生成一周不重样的做菜计划，含买菜清单和做法步骤，实测解决每天吃什么这个世纪难题。">
+    <meta name="DC.title" content="AI菜谱教程 用AI生成一周不重样的做菜计划">
+    <meta name="DC.creator" content="AiToollab">
+    <meta name="DC.subject" content="AI菜谱, AI做菜, 一周菜谱, AI饮食计划, 买菜清单">
+    <meta name="DC.description" content="手把手教你用AI做菜谱规划。冰箱里剩什么食材告诉AI，自动生成一周不重样的做菜计划，含买菜清单和做法步骤，实测解决每天吃什么这个世纪难题。">
+    <meta name="DC.publisher" content="AiToollab">
+    <meta name="DC.date" content="2026-12-07">
+    <meta name="DC.language" content="zh-CN">
+    <style>
+        :root { --bg: #0d1117; --card: #161b22; --border: #30363d; --text: #e6edf3; --muted: #8b949e; --accent: #58a6ff; --green: #3fb950; --purple: #a371f7; --orange: #f0883e; --gold: #f0b429; }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; background: var(--bg); color: var(--text); line-height: 1.9; font-size: 17px; }
+        a { color: var(--accent); text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        .header { background: linear-gradient(135deg, #0d1117 0%, #1a2035 50%, #0d1117 100%); border-bottom: 1px solid var(--border); padding: 40px 24px; text-align: center; }
+        .badge { display: inline-block; background: rgba(88,166,255,0.12); color: var(--accent); font-size: 13px; font-weight: 600; padding: 4px 14px; border-radius: 20px; margin-bottom: 16px; }
+        h1 { font-size: 28px; max-width: 680px; margin: 0 auto 12px; line-height: 1.4; }
+        .meta { color: var(--muted); font-size: 14px; margin-bottom: 16px; }
+        .tags { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; }
+        .tag { background: rgba(255,255,255,0.06); padding: 4px 12px; border-radius: 6px; font-size: 13px; color: var(--muted); }
+        article.container { max-width: 720px; margin: 40px auto; padding: 0 24px; }
+        article.container p { margin-bottom: 1.2em; }
+        article.container h2 { margin-top: 2em; margin-bottom: 0.8em; font-size: 22px; color: var(--accent); }
+        .lead { font-size: 18px; color: var(--muted); border-left: 3px solid var(--accent); padding-left: 16px; margin-bottom: 2em; }
+        .cta-box { background: linear-gradient(135deg, rgba(88,166,255,0.08) 0%, rgba(163,113,247,0.08) 100%); border: 1px solid var(--border); border-radius: 12px; padding: 32px; text-align: center; margin: 2em 0; }
+        .cta-box h3 { font-size: 20px; margin-bottom: 12px; }
+        .cta-box p { color: var(--muted); font-size: 14px; margin-bottom: 16px; }
+        .cta-btn { display: inline-block; background: linear-gradient(135deg, var(--accent), var(--purple)); color: #fff; padding: 12px 32px; border-radius: 8px; font-weight: 600; font-size: 16px; transition: opacity .2s; }
+        .cta-btn:hover { opacity: 0.9; text-decoration: none; }
+        .disclaimer { font-size: 12px; color: #475569; text-align: center; margin: 1.5em 0; }
+        footer { text-align: center; padding: 32px 24px; border-top: 1px solid var(--border); font-size: 14px; color: var(--muted); }
+        footer a { color: var(--muted); }
+        .faq-item { margin-bottom: 1.2em; }
+        .faq-item h3 { font-size: 17px; color: var(--text); margin-bottom: 0.4em; }
+        .faq-item p { color: var(--muted); font-size: 15px; }
+    </style>
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+            "@type": "Article",
+            "headline": "AI菜谱教程 用AI生成一周不重样的做菜计划",
+            "description": "手把手教你用AI做菜谱规划。冰箱里剩什么食材告诉AI，自动生成一周不重样的做菜计划，含买菜清单和做法步骤，实测解决每天吃什么这个世纪难题。",
+            "author": {"@type": "Person", "@id": "https://www.aitoollab.top/#author", "name": "AiToollab", "url": "https://github.com/AiToollab"},
+            "datePublished": "2026-12-07T12:00:00+08:00",
+            "dateModified": "2026-12-07T12:00:00+08:00",
+            "publisher": {"@type": "Person", "name": "AiToollab"},
+            "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.aitoollab.top/tutorials/ai-recipe-planning-tutorial-20261207/"},
+            "wordCount": 1020,
+            "articleSection": "AI教程",
+            "keywords": ["AI菜谱","AI做菜","AI一周菜谱","AI饮食计划","买菜清单"],
+            "image": {"@type": "ImageObject", "url": "https://www.aitoollab.top/tutorials/ai-recipe-planning-tutorial-20261207/og-ai-recipe-planning-tutorial-20261207.jpg"},
+            "timeRequired": "PT10M",
+            "speakable": {"@type": "SpeakableSpecification", "cssSelector": ["h1", ".lead", "h2"]}
+        },
+        {
+            "@type": "HowTo",
+            "name": "用AI生成一周菜谱计划",
+            "description": "三步完成AI菜谱规划 从报食材到买菜清单",
+            "step": [
+                {"@type": "HowToStep", "name": "把家里食材和偏好告诉AI", "text": "列出现有食材口味忌口和厨具条件", "url": "https://www.aitoollab.top/tutorials/ai-recipe-planning-tutorial-20261207/#step1"},
+                {"@type": "HowToStep", "name": "生成一周菜谱并调整", "text": "让AI按天排菜谱不重样 不满意单独换某天的菜", "url": "https://www.aitoollab.top/tutorials/ai-recipe-planning-tutorial-20261207/#step2"},
+                {"@type": "HowToStep", "name": "让AI汇总买菜清单", "text": "按一周菜谱自动汇总买菜清单分荤素标注", "url": "https://www.aitoollab.top/tutorials/ai-recipe-planning-tutorial-20261207/#step3"}
+            ]
+        },
+        {
+            "@type": "FAQPage",
+            "mainEntity": [
+                {"@type": "Question", "name": "AI生成的菜谱靠谱吗 会不会瞎编做法", "acceptedAnswer": {"@type": "Answer", "text": "家常菜层面AI相当靠谱，火候时间调料比例都是常见做法。要留意的是冷门食材和创意菜，建议陌生菜名先搜一下确认存在再做。另外AI不知道你家灶的火力，时间参考着调。"}},
+                {"@type": "Question", "name": "AI能根据冰箱剩菜推荐菜谱吗", "acceptedAnswer": {"@type": "Answer", "text": "可以，这是AI菜谱最好用的场景。把冰箱里有的食材列给AI，让它只基于现有食材给做法，清冰箱神器。拍照识别食材的工具也开始支持这个功能。"}},
+                {"@type": "Question", "name": "有忌口或者健身减脂需求能用吗", "acceptedAnswer": {"@type": "Answer", "text": "这正是提示词该发挥的地方。把忌口、过敏原、热量预算、蛋白质目标写进提示词，AI会按约束生成。减脂餐配比这种事AI算得比人细，但重大健康问题还是要听医生的。"}},
+                {"@type": "Question", "name": "AI菜谱需要付费工具吗", "acceptedAnswer": {"@type": "Answer", "text": "不用。ChatGPT、豆包、DeepSeek的免费版做菜谱规划完全够用。想要菜谱配图或者语音交互这类进阶体验，部分工具的会员才需要付费。"}}
+            ]
+        },
+        {"@type": "Person", "@id": "https://www.aitoollab.top/#author", "name": "AiToollab", "url": "https://github.com/AiToollab", "description": "AI工具实战研究者 专注于AI效率提升与自动化。"},
+        {"@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "首页", "item": "https://www.aitoollab.top/"},
+            {"@type": "ListItem", "position": 2, "name": "教程", "item": "https://www.aitoollab.top/tutorials/"},
+            {"@type": "ListItem", "position": 3, "name": "AI菜谱教程 用AI生成一周不重样的做菜计划", "item": "https://www.aitoollab.top/tutorials/ai-recipe-planning-tutorial-20261207/"}
+        ]},
+        {"@type": "WebSite", "name": "AiToollab", "url": "https://www.aitoollab.top/", "potentialAction": {"@type": "SearchAction", "target": "https://www.aitoollab.top/?s=AI", "query-input": "required name=search_term_string"}}
+    ]
+}
+    </script>
+    <meta name="description:en" content="A practical guide to weekly meal planning with AI. Turn what's in your fridge into a week of varied recipes with a shopping list." />
+    <meta property="og:description:en" content="Use AI to plan a week of meals from your fridge contents, complete with a shopping list." />
+    <meta property="og:title:en" content="AI Recipe Tutorial: Plan a Week of Meals in 10 Minutes" />
+</head>
+<body>
+<nav class="site-topnav" style="position:sticky;top:0;width:100vw;margin-left:calc(50% - 50vw);z-index:100;background:rgba(13,17,23,0.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--border,#30363d);font-size:14px;">
+    <div style="max-width:1120px;margin:0 auto;min-height:56px;display:flex;align-items:center;gap:26px;padding:0 20px;">
+        <a href="/" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--text,#e6edf3);font-weight:700;font-size:16px;white-space:nowrap;flex-shrink:0;">
+            <span style="font-size:20px;">🧰</span><span>AiToollab</span>
+        </a>
+        <a href="/" style="color:var(--muted,#8b949e);text-decoration:none;white-space:nowrap;">首页</a>
+        <a href="/tutorials/" style="color:var(--muted,#8b949e);text-decoration:none;white-space:nowrap;">教程</a>
+        <a href="/articles/cases/" style="color:var(--muted,#8b949e);text-decoration:none;white-space:nowrap;">案例</a>
+        <a href="/projects/" style="margin-left:auto;padding:7px 14px;border-radius:7px;background:linear-gradient(135deg,#58a6ff,#3fb950);color:#fff;text-decoration:none;font-weight:600;white-space:nowrap;flex-shrink:0;"><span data-ab-slot="projects-cta">项目库</span></a>
+    </div>
+</nav>
+    <div class="author-box" style="display:flex;align-items:center;gap:12px;background:var(--card);border:1px solid var(--border);border-radius:12px;padding:16px 20px;margin:24px auto;font-size:14px;max-width:720px;">
+        <div style="width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,#3fb950,#58a6ff);display:flex;align-items:center;justify-content:center;font-size:20px;flex-shrink:0;">🍳</div>
+        <div>
+            <p style="font-weight:600;color:var(--text);margin:0;">AiToollab 实战导师</p>
+            <p style="color:var(--muted);margin:4px 0 0;font-size:13px;">每一种方法都经过亲手测试 不纸上谈兵</p>
+        </div>
+    </div>
+    <header class="header">
+        <div class="badge">🍚 AI生活 一周吃啥不再纠结</div>
+        <h1>AI菜谱教程 用AI生成一周不重样的做菜计划</h1>
+        <div class="meta">2026-12-07</div>
+        <div class="tags">
+            <span class="tag">AI菜谱</span>
+            <span class="tag">AI做饭</span>
+            <span class="tag">买菜清单</span>
+        </div>
+    </header>
+    <article class="container">
+
+<p class="lead">
+    每天晚上六点半，我家都会上演同一段对话，今天吃什么。随便。随便是什么。这样循环了五年，直到上个月我把这事丢给了AI。现在每周日晚花十分钟，AI把下一周七天的菜、做法、买菜清单全部排好，冰箱利用率都变高了，剩菜都少了。这个方法今天原样分享给你。
+</p>
+
+<p>
+    我跟你说，AI菜谱这件事听起来像花活，用起来才知道是真刚需。它解决的不是「不会做菜」，是「不知道做什么」这个更折磨人的问题。而且它比菜谱App强的地方在于，菜谱App给你一万道菜让你自己挑，AI直接按你家的情况替你挑好。
+</p>
+
+<h2 id="step1">第一步，把家里食材和偏好告诉AI</h2>
+
+<p>
+    第一次用要跟AI交代清楚你的情况。家里有什么食材，冰箱里剩的半棵白菜两个土豆也要说。口味偏好，能不能吃辣，有没有忌口。厨具条件，有没有烤箱空气炸锅。几个人吃饭，预算多少。这些信息一次给全，AI排的菜谱才不会出现你家没有烤箱还建议你烤四十分钟的尴尬。
+
+    顺手说一句，把这段信息存成固定模板，每次只改食材部分就行。你想想看，这就跟跟餐厅熟了之后报个「老规矩」是一个体验，AI记得你的口味，越用越省事。
+</p>
+
+<h2 id="step2">第二步，生成一周菜谱并单独调整</h2>
+
+<p>
+    提示词我给你一个实测好用的版本。「根据我家的食材和口味，帮我排一份周一到周五的晚餐菜谱，要求每天一荤一素一汤，五天不重样，做法简单半小时内能搞定，每道菜附上步骤和调料用量」。发给豆包或者ChatGPT，半分钟出一整周的方案。
+</p>
+
+<p>
+    出来之后别照单全收，哪里不满意单独说。周三的菜不想吃了，就只让AI换周三，其他的别动。这样改两次基本就是一份你完全满意的菜谱了。我当时就是靠这个笨办法调出来的，比在菜谱App里刷一小时快多了。。。
+</p>
+
+<h2 id="step3">第三步，让AI汇总买菜清单</h2>
+
+<p>
+    这一步是我觉得最香的。菜谱定了之后补一句，「把这份菜谱需要的食材汇总成一张买菜清单，按荤菜素菜调料分类，注明每周要买的量和哪些家里已经有了」。AI会自动把五天里重复用到的食材合并，比如葱花算了三次它只列一份。周末拿着清单去一趟超市，一周的菜一次买齐。
+</p>
+
+<p>
+    剩下的一个用法是清冰箱。周四晚上冰箱剩了点 unpredictable 的边角料，直接拍照或者列给AI，「用这些食材做顿晚饭，不要另外买新的」。这可能是我用AI做饭以来幸福感提升最大的一个功能，以前那些放蔫的青菜终于不再进垃圾桶了。
+</p>
+
+<p>
+    说真的，AI菜谱只是AI管生活的入口。同样的思路套在健身餐、减脂计划、给老人的营养餐上全成立，换一句提示词的事。我把这些生活规划的提示词整理进了提示词包，含一周菜谱、减脂餐、便当规划这些模板，拿来就能用。
+</p>
+
+<div class="cta-box">
+    <h3>🚀 我整理了AI生活规划提示词包</h3>
+    <p>一周菜谱、减脂餐、便当规划、买菜清单模板全覆盖，每一条都经过实操验证，拿来就能用。</p>
+    <a href="/prompt-pack/" class="cta-btn">看看提示词包 →</a>
+    <p class="disclaimer">每周十分钟 告别今天吃什么</p>
+</div>
+
+<h2>AI菜谱常见问题</h2>
+
+<div class="faq-item">
+    <h3>AI生成的菜谱靠谱吗 会不会瞎编做法</h3>
+    <p>家常菜层面AI相当靠谱，火候时间调料比例都是常见做法。要留意冷门食材和创意菜，陌生菜名先搜一下确认存在再做。另外AI不知道你家灶的火力，时间参考着调。</p>
+</div>
+
+<div class="faq-item">
+    <h3>AI能根据冰箱剩菜推荐菜谱吗</h3>
+    <p>可以，这是AI菜谱最好用的场景。把冰箱里有的食材列给AI，让它只基于现有食材给做法，清冰箱神器。部分工具还支持拍照识别食材。</p>
+</div>
+
+<div class="faq-item">
+    <h3>有忌口或者健身减脂需求能用吗</h3>
+    <p>正是提示词该发挥的地方。把忌口、过敏原、热量预算、蛋白质目标写进提示词，AI会按约束生成。重大健康问题还是要听医生的。</p>
+</div>
+
+<div class="faq-item">
+    <h3>AI菜谱需要付费工具吗</h3>
+    <p>不用。ChatGPT、豆包、DeepSeek的免费版做菜谱规划完全够用。想要菜谱配图、语音交互这类进阶体验才需要考虑会员。</p>
+</div>
+
+    </article>
+    <footer>
+        <p>© 2026 <a href="https://www.aitoollab.top">AiToollab</a> — 磨平一些信息差</p>
+        <p style="margin-top:8px;font-size:13px;"><a href="/">首页</a> · <a href="/tutorials/">教程</a> · <a href="/about/">关于</a></p>
+    </footer>
+    <div class="footer" style="text-align:center;padding:20px;font-size:13px;color:var(--muted);"></div>
+<button id="back-to-top" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="返回顶部">↑</button>
+<style>#back-to-top{position:fixed;bottom:24px;right:24px;width:44px;height:44px;border-radius:50%;background:#2563eb;color:#fff;border:none;cursor:pointer;font-size:18px;opacity:0;transition:opacity .3s;z-index:999;pointer-events:none}#back-to-top.show{opacity:.85;pointer-events:auto}#back-to-top:hover{opacity:1}</style>
+<script>window.addEventListener('scroll',function(){var b=document.getElementById('back-to-top');if(b)b.classList.toggle('show',window.scrollY>400);});</script>
+<script src="/ab-test.js" defer></script>
+</body>
+</html>
