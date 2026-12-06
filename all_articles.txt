@@ -301,3 +301,4 @@ articles/news/deepseek-v4-1-flash-single-4090-local-ai-service-side-hustle-20261
 tutorials/ai-avatar-generation-tutorial-20261207/
 tutorials/ai-comic-strip-tutorial-20261207/
 tutorials/ai-recipe-planning-tutorial-20261207/
+tutorials/ai-wechat-moments-ai-writing-tutorial-20261214/
