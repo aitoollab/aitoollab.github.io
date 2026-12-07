@@ -5,7 +5,7 @@
   <link href="https://www.aitoollab.top/feed.xml" rel="self"/>
   <link href="https://www.aitoollab.top/"/>
   <id>https://www.aitoollab.top/</id>
-  <updated>2026-12-07T08:00:00+08:00</updated>
+  <updated>2026-12-08T08:00:00+08:00</updated>
   <author>
     <name>AiToollab</name>
     <uri>https://www.aitoollab.top</uri>
@@ -20,6 +20,16 @@
     <published>2026-12-14T08:00:00+08:00</published>
     <summary type="text">微信朋友圈AI帮写怎么用。小微帮写生成三条备选文案，微信输入法问AI随时改语气，手把手教你日更朋友圈不憋词，还能顺手做私。。</summary>
     <category term="教程"/>
+  </entry>
+
+  <entry>
+    <title>Claude偷偷烧你的token写bug报告，普通人怎么靠AI副业避开这种坑</title>
+    <link href="https://www.aitoollab.top/articles/news/claude-token-bug-report-trust-side-hustle-20261208/"/>
+    <id>https://www.aitoollab.top/articles/news/claude-token-bug-report-trust-side-hustle-20261208/</id>
+    <updated>2026-12-08T08:00:00+08:00</updated>
+    <published>2026-12-08T08:00:00+08:00</published>
+    <summary type="text">Claude Code会自己烧你的token给官方写bug报告，HN上吵翻了。想做AI副业赚钱的普通人怎么避开这种隐形成。。</summary>
+    <category term="热点"/>
   </entry>
 
   <entry>
@@ -199,16 +209,6 @@
     <updated>2026-09-18T08:00:00+08:00</updated>
     <published>2026-09-18T08:00:00+08:00</published>
     <summary type="text">AI商品详情页制作教程，教你用ChatGPT、Canva和可灵AI整理卖点、生成配图与页面文案，适合电商小店和接单副业。</summary>
-    <category term="教程"/>
-  </entry>
-
-  <entry>
-    <title>AI面试题生成教程，用ChatGPT给小团队做一套靠谱的面试题</title>
-    <link href="https://www.aitoollab.top/tutorials/ai-interview-question-tutorial-20260918/"/>
-    <id>https://www.aitoollab.top/tutorials/ai-interview-question-tutorial-20260918/</id>
-    <updated>2026-09-18T08:00:00+08:00</updated>
-    <published>2026-09-18T08:00:00+08:00</published>
-    <summary type="text">AI面试题生成教程，教你用ChatGPT根据岗位职责设计结构化面试题、评分标准和面试记录表，适合小团队招聘与人事接单。</summary>
     <category term="教程"/>
   </entry>
 
