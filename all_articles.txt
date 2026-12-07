@@ -302,3 +302,4 @@ tutorials/ai-avatar-generation-tutorial-20261207/
 tutorials/ai-comic-strip-tutorial-20261207/
 tutorials/ai-recipe-planning-tutorial-20261207/
 tutorials/ai-wechat-moments-ai-writing-tutorial-20261214/
+articles/news/claude-token-bug-report-trust-side-hustle-20261208/index.html
