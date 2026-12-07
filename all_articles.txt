@@ -296,8 +296,8 @@ articles/cases/ai-bookkeeping-assistant-claude-finance-side-hustle-20261205/inde
 articles/news/ai-agent-hiring-freeze-side-hustle-20261205/index.html
 articles/cases/ai-remote-work-guardian-agent-side-hustle-20261206/index.html
 
-articles/news/deepseek-v4-1-flash-single-4090-local-ai-service-side-hustle-20261207/index.htmlarticles/cases/ai-app-hosting-maintenance-service-side-hustle-20261206/index.html
-
+articles/news/deepseek-v4-1-flash-single-4090-local-ai-service-side-hustle-20261207/index.html
+articles/cases/ai-app-hosting-maintenance-service-side-hustle-20261206/index.html
 tutorials/ai-avatar-generation-tutorial-20261207/
 tutorials/ai-comic-strip-tutorial-20261207/
 tutorials/ai-recipe-planning-tutorial-20261207/
