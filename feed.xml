@@ -5,7 +5,7 @@
   <link href="https://www.aitoollab.top/feed.xml" rel="self"/>
   <link href="https://www.aitoollab.top/"/>
   <id>https://www.aitoollab.top/</id>
-  <updated>2026-12-08T08:00:00+08:00</updated>
+  <updated>2026-12-09T08:00:00+08:00</updated>
   <author>
     <name>AiToollab</name>
     <uri>https://www.aitoollab.top</uri>
@@ -19,6 +19,46 @@
     <updated>2026-12-14T08:00:00+08:00</updated>
     <published>2026-12-14T08:00:00+08:00</published>
     <summary type="text">微信朋友圈AI帮写怎么用。小微帮写生成三条备选文案，微信输入法问AI随时改语气，手把手教你日更朋友圈不憋词，还能顺手做私。。</summary>
+    <category term="教程"/>
+  </entry>
+
+  <entry>
+    <title>不会写代码的生态学家在用AI搭软件，vibe coding赚钱路子又宽了一截</title>
+    <link href="https://www.aitoollab.top/articles/news/reef-ecologist-vibecoding-side-hustle-20261209/"/>
+    <id>https://www.aitoollab.top/articles/news/reef-ecologist-vibecoding-side-hustle-20261209/</id>
+    <updated>2026-12-09T08:00:00+08:00</updated>
+    <published>2026-12-09T08:00:00+08:00</published>
+    <summary type="text">连海边数珊瑚的生态学家都开始用AI agent搭软件了，vibe coding赚钱还远吗？拆解三个普通人能上手的AI副业。。</summary>
+    <category term="热点"/>
+  </entry>
+
+  <entry>
+    <title>小红书怎么赚钱 2026年普通人从0做号的完整流程</title>
+    <link href="https://www.aitoollab.top/tutorials/xiaohongshu-earn-money-tutorial-20261209/"/>
+    <id>https://www.aitoollab.top/tutorials/xiaohongshu-earn-money-tutorial-20261209/</id>
+    <updated>2026-12-09T08:00:00+08:00</updated>
+    <published>2026-12-09T08:00:00+08:00</published>
+    <summary type="text">小红书怎么赚钱手把手教程。从养号、找对标、做内容到开通变现，小红书带货和接广告的真实流程拆解，含0粉丝起步的踩坑经验。</summary>
+    <category term="教程"/>
+  </entry>
+
+  <entry>
+    <title>AI短剧教程 从学会制作到卖课赚钱的完整路径</title>
+    <link href="https://www.aitoollab.top/tutorials/ai-short-drama-course-tutorial-20261209/"/>
+    <id>https://www.aitoollab.top/tutorials/ai-short-drama-course-tutorial-20261209/</id>
+    <updated>2026-12-09T08:00:00+08:00</updated>
+    <published>2026-12-09T08:00:00+08:00</published>
+    <summary type="text">AI短剧教学全流程教程。用AI写剧本、生成画面、配音剪辑做出第一部短剧，再把制作过程打包成课卖出去，拆解AI短剧卖课的定。。</summary>
+    <category term="教程"/>
+  </entry>
+
+  <entry>
+    <title>AI记忆系统搭建教程 如何给AI搭建长期记忆库</title>
+    <link href="https://www.aitoollab.top/tutorials/ai-memory-system-tutorial-20261209/"/>
+    <id>https://www.aitoollab.top/tutorials/ai-memory-system-tutorial-20261209/</id>
+    <updated>2026-12-09T08:00:00+08:00</updated>
+    <published>2026-12-09T08:00:00+08:00</published>
+    <summary type="text">如何给AI搭建记忆系统的实操教程。用记忆指令、记忆文件、MEMORY.md三层结构给AI搭长期记忆库，聊一次就记住你的习。。</summary>
     <category term="教程"/>
   </entry>
 
@@ -169,46 +209,6 @@
     <updated>2026-11-07T08:00:00+08:00</updated>
     <published>2026-11-07T08:00:00+08:00</published>
     <summary type="text">AI漫剧制作报价从每分钟5000元跌到200元，22万部新剧里不到0.5%播放破亿。本文拆解三个普通人还能接到单的入口，。。</summary>
-    <category term="案例"/>
-  </entry>
-
-  <entry>
-    <title>AI闲鱼卖货教程，商品文案和回复话术怎么写</title>
-    <link href="https://www.aitoollab.top/tutorials/ai-xianyu-selling-tutorial-20261107/"/>
-    <id>https://www.aitoollab.top/tutorials/ai-xianyu-selling-tutorial-20261107/</id>
-    <updated>2026-11-07T08:00:00+08:00</updated>
-    <published>2026-11-07T08:00:00+08:00</published>
-    <summary type="text">AI闲鱼卖货教程，用ChatGPT写标题关键词、商品描述和砍价回复，讲清闲鱼卖货怎么赚钱的实操方法，处理闲置和轻库存都能。。</summary>
-    <category term="教程"/>
-  </entry>
-
-  <entry>
-    <title>AI写公众号文章教程，从选题到排版四步走</title>
-    <link href="https://www.aitoollab.top/tutorials/ai-gongzhonghao-article-tutorial-20261107/"/>
-    <id>https://www.aitoollab.top/tutorials/ai-gongzhonghao-article-tutorial-20261107/</id>
-    <updated>2026-11-07T08:00:00+08:00</updated>
-    <published>2026-11-07T08:00:00+08:00</published>
-    <summary type="text">AI写公众号文章教程，用ChatGPT和Claude做选题、标题、正文和排版，讲清公众号文章怎么写的完整流程，附提示词写。。</summary>
-    <category term="教程"/>
-  </entry>
-
-  <entry>
-    <title>OpenAI推出Astra for Law，普通人怎么靠AI法律工作流赚钱</title>
-    <link href="https://www.aitoollab.top/articles/news/openai-astra-for-law-ai-legal-workflow-side-hustle-20260919/"/>
-    <id>https://www.aitoollab.top/articles/news/openai-astra-for-law-ai-legal-workflow-side-hustle-20260919/</id>
-    <updated>2026-09-19T08:00:00+08:00</updated>
-    <published>2026-09-19T08:00:00+08:00</published>
-    <summary type="text">OpenAI推出Astra for Law，普通人怎么靠AI法律工作流赚钱？从合同资料整理、法律检索辅助到企业知识库搭建。。</summary>
-    <category term="热点"/>
-  </entry>
-
-  <entry>
-    <title>OpenSpace技能管理怎么接单赚钱，AI Agent技能仓库服务实操拆解</title>
-    <link href="https://www.aitoollab.top/articles/cases/openspace-agent-skill-management-side-hustle-20260919/"/>
-    <id>https://www.aitoollab.top/articles/cases/openspace-agent-skill-management-side-hustle-20260919/</id>
-    <updated>2026-09-19T08:00:00+08:00</updated>
-    <published>2026-09-19T08:00:00+08:00</published>
-    <summary type="text">OpenSpace是HKUDS推出的AI Agent技能管理层，能记录真实任务质量、追踪技能版本、控制技能进化。本文拆解。。</summary>
     <category term="案例"/>
   </entry>
 
