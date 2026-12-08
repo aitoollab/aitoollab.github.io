@@ -3042,4 +3042,10 @@
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
+    <url>
+        <loc>https://www.aitoollab.top/tutorials/xiaohongshu-earn-money-tutorial-20261209/</loc>
+        <lastmod>2026-12-08</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
 </urlset>
