@@ -5,7 +5,7 @@
   <link href="https://www.aitoollab.top/feed.xml" rel="self"/>
   <link href="https://www.aitoollab.top/"/>
   <id>https://www.aitoollab.top/</id>
-  <updated>2026-12-09T08:00:00+08:00</updated>
+  <updated>2026-12-10T08:00:00+08:00</updated>
   <author>
     <name>AiToollab</name>
     <uri>https://www.aitoollab.top</uri>
@@ -20,6 +20,16 @@
     <published>2026-12-14T08:00:00+08:00</published>
     <summary type="text">微信朋友圈AI帮写怎么用。小微帮写生成三条备选文案，微信输入法问AI随时改语气，手把手教你日更朋友圈不憋词，还能顺手做私。。</summary>
     <category term="教程"/>
+  </entry>
+
+  <entry>
+    <title>谷歌Nano Banana 3发布 一张图拆成图层 普通人怎么靠AI改图接单赚钱</title>
+    <link href="https://www.aitoollab.top/articles/news/nano-banana-3-image-layers-side-hustle-20261210/"/>
+    <id>https://www.aitoollab.top/articles/news/nano-banana-3-image-layers-side-hustle-20261210/</id>
+    <updated>2026-12-10T08:00:00+08:00</updated>
+    <published>2026-12-10T08:00:00+08:00</published>
+    <summary type="text">谷歌Nano Banana 3把一张平面图拆成可编辑图层，文字一键换语言。本文拆解透明底素材包、电商产品图分层精修、跨境。。</summary>
+    <category term="热点"/>
   </entry>
 
   <entry>
@@ -200,16 +210,6 @@
     <published>2026-11-07T08:00:00+08:00</published>
     <summary type="text">两个人花2万美元训出开源文生图模型，普通人怎么靠定制模型接单？本文拆出同款出图、品牌专属模型和行业工具三条路，附报价和踩。。</summary>
     <category term="热点"/>
-  </entry>
-
-  <entry>
-    <title>AI漫剧怎么赚钱，制作费跌了96%之后的三个真实入口</title>
-    <link href="https://www.aitoollab.top/articles/cases/ai-comic-drama-service-side-hustle-20261107/"/>
-    <id>https://www.aitoollab.top/articles/cases/ai-comic-drama-service-side-hustle-20261107/</id>
-    <updated>2026-11-07T08:00:00+08:00</updated>
-    <published>2026-11-07T08:00:00+08:00</published>
-    <summary type="text">AI漫剧制作报价从每分钟5000元跌到200元，22万部新剧里不到0.5%播放破亿。本文拆解三个普通人还能接到单的入口，。。</summary>
-    <category term="案例"/>
   </entry>
 
 </feed>
