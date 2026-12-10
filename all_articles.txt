@@ -308,3 +308,4 @@ tutorials/xiaohongshu-earn-money-tutorial-20261209/
 tutorials/ai-memory-system-tutorial-20261209/
 tutorials/ai-short-drama-course-tutorial-20261209/
 articles/cases/copilot-fusion-ai-coding-cost-service-side-hustle-20261210/index.html
+articles/news/freelance-web-dev-end-ai-website-service-side-hustle-20261211/index.html
