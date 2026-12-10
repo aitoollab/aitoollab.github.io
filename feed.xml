@@ -5,7 +5,7 @@
   <link href="https://www.aitoollab.top/feed.xml" rel="self"/>
   <link href="https://www.aitoollab.top/"/>
   <id>https://www.aitoollab.top/</id>
-  <updated>2026-12-10T08:00:00+08:00</updated>
+  <updated>2026-12-11T08:00:00+08:00</updated>
   <author>
     <name>AiToollab</name>
     <uri>https://www.aitoollab.top</uri>
@@ -20,6 +20,16 @@
     <published>2026-12-14T08:00:00+08:00</published>
     <summary type="text">微信朋友圈AI帮写怎么用。小微帮写生成三条备选文案，微信输入法问AI随时改语气，手把手教你日更朋友圈不憋词，还能顺手做私。。</summary>
     <category term="教程"/>
+  </entry>
+
+  <entry>
+    <title>干了17年的自由职业者宣布关门 AI建站服务还能做吗 普通人怎么靠AI接单赚钱</title>
+    <link href="https://www.aitoollab.top/articles/news/freelance-web-dev-end-ai-website-service-side-hustle-20261211/"/>
+    <id>https://www.aitoollab.top/articles/news/freelance-web-dev-end-ai-website-service-side-hustle-20261211/</id>
+    <updated>2026-12-11T08:00:00+08:00</updated>
+    <published>2026-12-11T08:00:00+08:00</published>
+    <summary type="text">干了17年的自由职业网页开发者宣布生意终结，AI建站把成本打下来了。本文拆解AI建站交付、网站售后托管、一人军队接单三个。。</summary>
+    <category term="热点"/>
   </entry>
 
   <entry>
@@ -200,16 +210,6 @@
     <published>2026-11-08T08:00:00+08:00</published>
     <summary type="text">Anthropic IPO估值从1.5万亿被压到1.1万亿，AI涨价潮开始。普通人怎么在涨价前锁住利润？订阅额度套利、贵。。</summary>
     <category term="热点"/>
-  </entry>
-
-  <entry>
-    <title>AI有声书怎么接单，100万字真人报价2万，AI流水线几百块</title>
-    <link href="https://www.aitoollab.top/articles/cases/ai-audiobook-production-service-side-hustle-20261108/"/>
-    <id>https://www.aitoollab.top/articles/cases/ai-audiobook-production-service-side-hustle-20261108/</id>
-    <updated>2026-11-08T08:00:00+08:00</updated>
-    <published>2026-11-08T08:00:00+08:00</published>
-    <summary type="text">一本100万字的有声书，真人全套报价1万到2万5，AI配音只要几百块。本文拆解画本、演播、后期、审听四个环节的真实市场报。。</summary>
-    <category term="案例"/>
   </entry>
 
 </feed>
